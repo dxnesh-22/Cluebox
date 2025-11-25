@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+  <h2>Search Items</h2>
+  <form method="POST" enctype="multipart/form-data">
+    <label>Text search (name, location, date, description)<br>
+      <input name="q" placeholder="e.g. wallet">
+    </label>
+    <p>OR</p>
+    <label>Image search (upload an image to find similar ones)<br>
+      <input type="file" name="image" accept="image/*">
+    </label>
+    <button type="submit">Search</button>
+  </form>
+{% endblock %}

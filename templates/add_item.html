@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Add Lost/Found Item</h2>
+<form method="POST" enctype="multipart/form-data">
+  <label>Name:</label>
+  <input type="text" name="name" required />
+
+  <label>Location:</label>
+  <input type="text" name="location" required />
+
+  <label>Date (YYYY-MM-DD):</label>
+  <input type="text" name="lost_date" required />
+
+  <label>Description:</label>
+  <textarea name="description" rows="3"></textarea>
+
+  <label>Status:</label>
+  <select name="status" required>
+    <option value="lost">Lost</option>
+    <option value="found">Found</option>
+  </select>
+
+  <label>Image:</label>
+  <input type="file" name="image" accept="image/*" onchange="previewImage(event)" />
+
+  <img id="preview" src="#" alt="Image Preview" style="display:none;" />
+
+  <button type="submit">Submit</button>
+</form>
+{% endblock %}

@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block content %}
+  <section>
+    <h2>Recent items</h2>
+    {% if items %}
+      <div class="grid">
+      {% for it in items %}
+        <div class="card">
+          <img src="/uploads/{{ it[6] }}" alt="item image">
+          <h3>{{ it[1] }}</h3>
+          <p><strong>Status:</strong> {{ it[5] }}</p>
+          <p><strong>Location:</strong> {{ it[2] }}</p>
+          <p><strong>Lost/Found date:</strong> {{ it[3] }}</p>
+          <p>{{ it[4] }}</p>
+        </div>
+      {% endfor %}
+      </div>
+    {% else %}
+      <p>No items yet — add one!</p>
+    {% endif %}
+  </section>
+{% endblock %}

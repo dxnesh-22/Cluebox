@@ -1,0 +1,32 @@
+body{font-family:system-ui,Arial;margin:0;padding:0;background:#f6f7fb;color:#111}
+header{background:#fd0d0d;color:white;padding:12px 20px;display:flex;justify-content:space-between;align-items:center}
+header a{color:white;text-decoration:none}
+main{padding:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card {
+  width: 300px;          /* limit card width instead of 100% */
+  margin: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  display: inline-block; /* so cards sit side by side */
+  vertical-align: top;
+  flex: 0 0 300px;
+}
+.card img {
+  width: 100%;          /* take full card width */
+  height: auto;         /* auto height keeps full image ratio */
+  object-fit: contain;  /* ensures the whole image is visible */
+  display: block;
+}
+form label{display:block;margin:10px 0}
+input[type=file], input, textarea, select{width:100%;padding:8px;border-radius:6px;border:1px solid #ddd}
+button{background:#0d6efd;color:white;border:none;padding:10px 14px;border-radius:6px;cursor:pointer}
+.flashes{list-style:none;padding:0}
+.flashes li{background:#fffbcc;padding:8px;border-radius:6px;margin-bottom:8px}
+.results {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;              /* control the gap explicitly */
+  justify-content: flex-start;
+}
